@@ -1,0 +1,24 @@
+
+[
+  {
+    "id": "mash",
+    "name": "マシュ・キリエライト",
+    "className": "シールダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "artoria",
+    "name": "アルトリア・ペンドラゴン",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "cu",
+    "name": "クー・フーリン",
+    "className": "ランサー",
+    "rarity": 3,
+    "maxLevel": 70
+  }
+]

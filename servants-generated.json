@@ -1,0 +1,3299 @@
+[
+  {
+    "id": "100100",
+    "name": "アルトリア・ペンドラゴン",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "100200",
+    "name": "アルトリア・ペンドラゴン〔オルタ〕",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "100300",
+    "name": "アルトリア・ペンドラゴン〔リリィ〕",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "100500",
+    "name": "ネロ・クラウディウス",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "100600",
+    "name": "ネロ・クラウディウス〔ブライド〕",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "100700",
+    "name": "ガウェイン",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "100800",
+    "name": "ジークフリート",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "100900",
+    "name": "モードレッド",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "101000",
+    "name": "エリザベート・バートリー〔ブレイブ〕",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "101200",
+    "name": "ベディヴィエール",
+    "className": "セイバー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "101300",
+    "name": "ガイウス・ユリウス・カエサル",
+    "className": "セイバー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "101400",
+    "name": "フェルグス・マック・ロイ",
+    "className": "セイバー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "101700",
+    "name": "宮本武蔵",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "101800",
+    "name": "アルテラ",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "101900",
+    "name": "ラーマ",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "102000",
+    "name": "ランスロット",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "102200",
+    "name": "ジル・ド・レェ",
+    "className": "セイバー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "102600",
+    "name": "シュヴァリエ・デオン",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "102700",
+    "name": "沖田総司",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "102800",
+    "name": "両儀式",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "102900",
+    "name": "アーサー・ペンドラゴン〔プロトタイプ〕",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "103000",
+    "name": "鈴鹿御前",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "103100",
+    "name": "フランケンシュタイン",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "103200",
+    "name": "柳生但馬守宗矩",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "103300",
+    "name": "シグルド",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "103400",
+    "name": "女王メイヴ",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "103500",
+    "name": "ディルムッド・オディナ",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "103600",
+    "name": "蘭陵王",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "103700",
+    "name": "紅閻魔",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "103800",
+    "name": "イアソン",
+    "className": "セイバー",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "103900",
+    "name": "ラクシュミー・バーイー",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "104000",
+    "name": "葛飾北斎",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "104100",
+    "name": "アストルフォ",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "104200",
+    "name": "ディオスクロイ",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "104300",
+    "name": "ローラン",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "104400",
+    "name": "斎藤一",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "104500",
+    "name": "巴御前",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "104600",
+    "name": "伊吹童子",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "104700",
+    "name": "渡辺綱",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "104800",
+    "name": "カルナ〔サンタ〕",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "104900",
+    "name": "千子村正",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "105000",
+    "name": "妖精騎士ガウェイン",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "105100",
+    "name": "沖田総司〔オルタ〕",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "105200",
+    "name": "シャルルマーニュ",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "105300",
+    "name": "徴姉妹",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "105400",
+    "name": "ガレス",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "105500",
+    "name": "山南敬助",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "105600",
+    "name": "メドゥーサ",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "105700",
+    "name": "セタンタ",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "105800",
+    "name": "テセウス",
+    "className": "セイバー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "105900",
+    "name": "ヤマトタケル",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "106000",
+    "name": "宮本伊織",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "106100",
+    "name": "リチャードⅠ世",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "106200",
+    "name": "黒姫",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "106300",
+    "name": "パッションリップ",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "106400",
+    "name": "近藤勇",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "106500",
+    "name": "ロード・ログレス",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "106600",
+    "name": "ジャック・ド・モレー",
+    "className": "セイバー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "106700",
+    "name": "グレイ・リリィ",
+    "className": "セイバー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "200100",
+    "name": "エミヤ",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "200200",
+    "name": "ギルガメッシュ",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "200300",
+    "name": "ロビンフッド",
+    "className": "アーチャー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "200500",
+    "name": "アタランテ",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "200600",
+    "name": "ダビデ",
+    "className": "アーチャー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "200800",
+    "name": "トリスタン",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "200900",
+    "name": "オリオン",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "201000",
+    "name": "ビリー・ザ・キッド",
+    "className": "アーチャー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "201100",
+    "name": "ニコラ・テスラ",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "201200",
+    "name": "エウリュアレ",
+    "className": "アーチャー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "201300",
+    "name": "アーラシュ",
+    "className": "アーチャー",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "201400",
+    "name": "俵藤太",
+    "className": "アーチャー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "201500",
+    "name": "アルジュナ",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "201600",
+    "name": "エミヤ〔オルタ〕",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "201800",
+    "name": "子ギル",
+    "className": "アーチャー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "202000",
+    "name": "イシュタル",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "202100",
+    "name": "巴御前",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "202200",
+    "name": "アルテラ・ザ・サン〔タ〕",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "202300",
+    "name": "ジェームズ・モリアーティ",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "202400",
+    "name": "織田信長",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "202500",
+    "name": "アン・ボニー＆メアリー・リード",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "202600",
+    "name": "アルトリア・ペンドラゴン",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "202700",
+    "name": "クロエ・フォン・アインツベルン",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "202800",
+    "name": "エレナ・ブラヴァツキー",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "202900",
+    "name": "浅上藤乃",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "203000",
+    "name": "ケイローン",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "203100",
+    "name": "ナポレオン",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "203200",
+    "name": "ジャンヌ・ダルク",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "203300",
+    "name": "アシュヴァッターマン",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "203400",
+    "name": "ウィリアム・テル",
+    "className": "アーチャー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "203500",
+    "name": "パリス",
+    "className": "アーチャー",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "203600",
+    "name": "刑部姫",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "203700",
+    "name": "カラミティ・ジェーン",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "203800",
+    "name": "超人オリオン",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "203900",
+    "name": "ナイチンゲール〔サンタ〕",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "204000",
+    "name": "清少納言",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "204100",
+    "name": "織田信勝",
+    "className": "アーチャー",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "204200",
+    "name": "イリヤスフィール・フォン・アインツベルン",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "204300",
+    "name": "妖精騎士トリスタン",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "204400",
+    "name": "アナスタシア＆ヴィイ",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "204500",
+    "name": "ゼノビア",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "204600",
+    "name": "源為朝",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "204700",
+    "name": "高杉晋作",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "204800",
+    "name": "ドゥルガー",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "204900",
+    "name": "ＵＤＫ－バーゲスト",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "205000",
+    "name": "プトレマイオス",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "205100",
+    "name": "杉谷善住坊",
+    "className": "アーチャー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "205200",
+    "name": "雑賀孫一",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "205300",
+    "name": "ツタンカーメン",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "205400",
+    "name": "ラーヴァ／ティアマト",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "205500",
+    "name": "ウルズ",
+    "className": "アーチャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "205600",
+    "name": "小野小町",
+    "className": "アーチャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "300100",
+    "name": "クー・フーリン",
+    "className": "ランサー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "300200",
+    "name": "ディルムッド・オディナ",
+    "className": "ランサー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "300300",
+    "name": "ヴラド三世〔EXTRA〕",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "300400",
+    "name": "カルナ",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "300500",
+    "name": "エリザベート・バートリー",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "300600",
+    "name": "武蔵坊弁慶",
+    "className": "ランサー",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "300700",
+    "name": "クー・フーリン〔プロトタイプ〕",
+    "className": "ランサー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "300800",
+    "name": "エルキドゥ",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "300900",
+    "name": "レオニダス一世",
+    "className": "ランサー",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "301000",
+    "name": "ロムルス",
+    "className": "ランサー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "301100",
+    "name": "フィン・マックール",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "301200",
+    "name": "ブリュンヒルデ",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "301300",
+    "name": "スカサハ",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "301400",
+    "name": "宝蔵院胤舜",
+    "className": "ランサー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "301600",
+    "name": "ヘクトール",
+    "className": "ランサー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "301700",
+    "name": "李書文",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "301900",
+    "name": "アルトリア・ペンドラゴン〔オルタ〕",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "302000",
+    "name": "アルトリア・ペンドラゴン",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "302400",
+    "name": "玉藻の前",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "302500",
+    "name": "清姫",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "302600",
+    "name": "ジャンヌ・ダルク・オルタ・サンタ・リリィ",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "302700",
+    "name": "メドゥーサ",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "302800",
+    "name": "ジャガーマン",
+    "className": "ランサー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "302900",
+    "name": "源頼光",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "303000",
+    "name": "パールヴァティー",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "303100",
+    "name": "哪吒",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "303200",
+    "name": "エレシュキガル",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "303300",
+    "name": "ワルキューレ",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "303400",
+    "name": "茨木童子",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "303500",
+    "name": "秦良玉",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "303600",
+    "name": "ブラダマンテ",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "303800",
+    "name": "長尾景虎",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "303900",
+    "name": "ガレス",
+    "className": "ランサー",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "304000",
+    "name": "謎のアルターエゴ・Λ",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "304100",
+    "name": "カイニス",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "304200",
+    "name": "ロムルス＝クィリヌス",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "304300",
+    "name": "宇津見エリセ",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "304400",
+    "name": "虞美人",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "304600",
+    "name": "ヴリトラ",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "304700",
+    "name": "パーシヴァル",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "304800",
+    "name": "妖精騎士ランスロット",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "304900",
+    "name": "メアリー・アニング",
+    "className": "ランサー",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "305000",
+    "name": "坂本龍馬",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "305100",
+    "name": "ドン・キホーテ",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "305300",
+    "name": "ブリトマート",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "305400",
+    "name": "ビーマ",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "305500",
+    "name": "ドブルイニャ・ニキチッチ",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "305600",
+    "name": "ヴァン・ゴッホ〔マイナー〕",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "305700",
+    "name": "ビショーネ",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "305800",
+    "name": "アショカ王",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "305900",
+    "name": "インドラ",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "306000",
+    "name": "美遊・エーデルフェルト",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "306100",
+    "name": "原田左之助",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "306200",
+    "name": "エリザベート・バートリー",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "306300",
+    "name": "グレイ・リリィ",
+    "className": "ランサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "306400",
+    "name": "デメテル",
+    "className": "ランサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "400100",
+    "name": "メドゥーサ",
+    "className": "ライダー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "400200",
+    "name": "イスカンダル",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "400300",
+    "name": "フランシス・ドレイク",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "400400",
+    "name": "アストルフォ",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "400600",
+    "name": "ゲオルギウス",
+    "className": "ライダー",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "400800",
+    "name": "エドワード・ティーチ",
+    "className": "ライダー",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "400900",
+    "name": "アン・ボニー＆メアリー・リード",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "401100",
+    "name": "ブーディカ",
+    "className": "ライダー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "401200",
+    "name": "オジマンディアス",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "401300",
+    "name": "女王メイヴ",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "401400",
+    "name": "牛若丸",
+    "className": "ライダー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "401500",
+    "name": "アレキサンダー",
+    "className": "ライダー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "401700",
+    "name": "マリー・アントワネット",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "401800",
+    "name": "ケツァル・コアトル",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "401900",
+    "name": "マルタ",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "402200",
+    "name": "アルトリア・ペンドラゴン〔サンタオルタ〕",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "402300",
+    "name": "坂田金時",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "402400",
+    "name": "モードレッド",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "402500",
+    "name": "クリストファー・コロンブス",
+    "className": "ライダー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "402600",
+    "name": "イシュタル",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "402700",
+    "name": "アルトリア・ペンドラゴン〔オルタ〕",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "402800",
+    "name": "イヴァン雷帝",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "402900",
+    "name": "アキレウス",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "403000",
+    "name": "坂本龍馬",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "403100",
+    "name": "赤兎馬",
+    "className": "ライダー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "403200",
+    "name": "司馬懿〔ライネス〕",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "403400",
+    "name": "バーソロミュー・ロバーツ",
+    "className": "ライダー",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "403500",
+    "name": "レオナルド・ダ・ヴィンチ",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "403600",
+    "name": "カーミラ",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "403700",
+    "name": "ネモ",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "403800",
+    "name": "オデュッセウス",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "403900",
+    "name": "マンドリカルド",
+    "className": "ライダー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "404000",
+    "name": "エウロペ",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "404100",
+    "name": "紫式部",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "404200",
+    "name": "ハベトロット",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "404300",
+    "name": "太公望",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "404400",
+    "name": "ドブルイニャ・ニキチッチ",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "404500",
+    "name": "カイニス",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "404600",
+    "name": "エリザベート・バートリー〔シンデレラ〕",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "404700",
+    "name": "コンスタンティノス11世",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "404800",
+    "name": "曲亭馬琴",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "404900",
+    "name": "黄飛虎",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "405000",
+    "name": "鈴鹿御前〔サマバケ〕",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "405200",
+    "name": "武田晴信",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "405300",
+    "name": "ネモ〔サンタ〕",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "405500",
+    "name": "アンドロメダ",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "405600",
+    "name": "ヒッポリュテ",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "405700",
+    "name": "ネモ／ノア",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "405800",
+    "name": "クリームヒルト",
+    "className": "ライダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "405900",
+    "name": "リリス",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "406000",
+    "name": "タマモアリア",
+    "className": "ライダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "500100",
+    "name": "メディア",
+    "className": "キャスター",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "500200",
+    "name": "ジル・ド・レェ",
+    "className": "キャスター",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "500300",
+    "name": "玉藻の前",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "500400",
+    "name": "ナーサリー・ライム",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "500500",
+    "name": "ハンス・クリスチャン・アンデルセン",
+    "className": "キャスター",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "500700",
+    "name": "ウィリアム・シェイクスピア",
+    "className": "キャスター",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "500800",
+    "name": "マーリン",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "500900",
+    "name": "レオナルド・ダ・ヴィンチ",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "501000",
+    "name": "ヴァン・ホーエンハイム・パラケルスス",
+    "className": "キャスター",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "501100",
+    "name": "チャールズ・バベッジ",
+    "className": "キャスター",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "501200",
+    "name": "ニトクリス",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "501400",
+    "name": "メフィストフェレス",
+    "className": "キャスター",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "501500",
+    "name": "ヴォルフガング・アマデウス・モーツァルト",
+    "className": "キャスター",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "501600",
+    "name": "ジェロニモ",
+    "className": "キャスター",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "501700",
+    "name": "メディア〔リリィ〕",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "501800",
+    "name": "ギルガメッシュ",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "501900",
+    "name": "諸葛孔明〔エルメロイⅡ世〕",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "502000",
+    "name": "アイリスフィール〔天の衣〕",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "502100",
+    "name": "クー・フーリン",
+    "className": "キャスター",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "502200",
+    "name": "玄奘三蔵",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "502300",
+    "name": "エレナ・ブラヴァツキー",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "502500",
+    "name": "トーマス・エジソン",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "502600",
+    "name": "エリザベート・バートリー〔ハロウィン〕",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "502700",
+    "name": "マリー・アントワネット",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "502800",
+    "name": "イリヤスフィール・フォン・アインツベルン",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "503000",
+    "name": "シェヘラザード",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "503200",
+    "name": "ネロ・クラウディウス",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "503300",
+    "name": "キルケー",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "503400",
+    "name": "シバの女王",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "503500",
+    "name": "アナスタシア",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "503600",
+    "name": "アヴィケブロン",
+    "className": "キャスター",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "503800",
+    "name": "ジーク",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "503900",
+    "name": "スカサハ＝スカディ",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "504000",
+    "name": "酒呑童子",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "504100",
+    "name": "美遊・エーデルフェルト",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "504200",
+    "name": "紫式部",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "504300",
+    "name": "アスクレピオス",
+    "className": "キャスター",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "504400",
+    "name": "陳宮",
+    "className": "キャスター",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "504500",
+    "name": "アルトリア・キャスター",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "504600",
+    "name": "ミス・クレーン",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "504700",
+    "name": "大黒天",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "504800",
+    "name": "シャルロット・コルデー",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "504900",
+    "name": "出雲阿国",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "505000",
+    "name": "マルタ〔サンタ〕",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "505100",
+    "name": "張角",
+    "className": "キャスター",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "505200",
+    "name": "武則天",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "505300",
+    "name": "雨の魔女トネリコ",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "505400",
+    "name": "由井正雪",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "505500",
+    "name": "久遠寺有珠",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "505600",
+    "name": "フランソワ・プレラーティ",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "505800",
+    "name": "小野小町",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "505900",
+    "name": "花咲翁",
+    "className": "キャスター",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "506000",
+    "name": "ビショーネ",
+    "className": "キャスター",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "600100",
+    "name": "佐々木小次郎",
+    "className": "アサシン",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "600200",
+    "name": "呪腕のハサン",
+    "className": "アサシン",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "600300",
+    "name": "百貌のハサン",
+    "className": "アサシン",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "600500",
+    "name": "ジャック・ザ・リッパー",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "600700",
+    "name": "ヘンリー・ジキル＆ハイド",
+    "className": "アサシン",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "600800",
+    "name": "クレオパトラ",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "600900",
+    "name": "静謐のハサン",
+    "className": "アサシン",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "601000",
+    "name": "ステンノ",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "601100",
+    "name": "荊軻",
+    "className": "アサシン",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "601200",
+    "name": "シャルル＝アンリ・サンソン",
+    "className": "アサシン",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "601300",
+    "name": "ファントム・オブ・ジ・オペラ",
+    "className": "アサシン",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "601400",
+    "name": "マタ・ハリ",
+    "className": "アサシン",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "601500",
+    "name": "エミヤ〔アサシン〕",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "601700",
+    "name": "カーミラ",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "601800",
+    "name": "謎のヒロインX",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "601900",
+    "name": "風魔小太郎",
+    "className": "アサシン",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "602100",
+    "name": "酒呑童子",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "602300",
+    "name": "両儀式",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "602400",
+    "name": "スカサハ",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "602500",
+    "name": "“山の翁”",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "602600",
+    "name": "燕青",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "602700",
+    "name": "武則天",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "602800",
+    "name": "ニトクリス",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "602900",
+    "name": "望月千代女",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "603000",
+    "name": "加藤段蔵",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "603100",
+    "name": "刑部姫",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "603200",
+    "name": "セミラミス",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "603300",
+    "name": "岡田以蔵",
+    "className": "アサシン",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "603400",
+    "name": "牛若丸",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "603500",
+    "name": "虞美人",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "603600",
+    "name": "李書文",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "603700",
+    "name": "カーマ",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "603800",
+    "name": "シャルロット・コルデー",
+    "className": "アサシン",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "603900",
+    "name": "グレイ",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "604000",
+    "name": "オキタ・Ｊ・ソウジ",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "604100",
+    "name": "鬼一法眼",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "604200",
+    "name": "光のコヤンスカヤ",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "604300",
+    "name": "オルトリンデ",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "604400",
+    "name": "ヒルド",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "604500",
+    "name": "スルーズ",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "604600",
+    "name": "呼延灼",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "604700",
+    "name": "テスカトリポカ",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "604800",
+    "name": "ロクスタ",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "604900",
+    "name": "果心居士",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "605000",
+    "name": "耀星のハサン",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "605100",
+    "name": "河上彦斎",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "605200",
+    "name": "蛇女房",
+    "className": "アサシン",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "605300",
+    "name": "ハサン・サッバーハ",
+    "className": "アサシン",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "700100",
+    "name": "ヘラクレス",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "700200",
+    "name": "ランスロット",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "700300",
+    "name": "呂布奉先",
+    "className": "バーサーカー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "700400",
+    "name": "フランケンシュタイン",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "700500",
+    "name": "スパルタクス",
+    "className": "バーサーカー",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "700600",
+    "name": "坂田金時",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "700700",
+    "name": "ヴラド三世",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "700800",
+    "name": "ベオウルフ",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "700900",
+    "name": "アステリオス",
+    "className": "バーサーカー",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "701000",
+    "name": "カリギュラ",
+    "className": "バーサーカー",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "701100",
+    "name": "ダレイオス三世",
+    "className": "バーサーカー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "701300",
+    "name": "清姫",
+    "className": "バーサーカー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "701400",
+    "name": "ナイチンゲール",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "701500",
+    "name": "エイリーク・ブラッドアクス",
+    "className": "バーサーカー",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "701600",
+    "name": "タマモキャット",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "702000",
+    "name": "クー・フーリン〔オルタ〕",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "702200",
+    "name": "茨木童子",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "702300",
+    "name": "源頼光",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "702400",
+    "name": "謎のヒロインX〔オルタ〕",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "702500",
+    "name": "土方歳三",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "702600",
+    "name": "茶々",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "702700",
+    "name": "ペンテシレイア",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "702800",
+    "name": "ポール・バニヤン",
+    "className": "バーサーカー",
+    "rarity": 1,
+    "maxLevel": 60
+  },
+  {
+    "id": "702900",
+    "name": "織田信長",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "703000",
+    "name": "アタランテ〔オルタ〕",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "703100",
+    "name": "ジャンヌ・ダルク〔オルタ〕",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "703200",
+    "name": "項羽",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "703300",
+    "name": "アルジュナ〔オルタ〕",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "703400",
+    "name": "サロメ",
+    "className": "バーサーカー",
+    "rarity": 2,
+    "maxLevel": 65
+  },
+  {
+    "id": "703500",
+    "name": "森長可",
+    "className": "バーサーカー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "703600",
+    "name": "宮本武蔵",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "703700",
+    "name": "鬼女紅葉",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "703800",
+    "name": "ブリュンヒルデ",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "703900",
+    "name": "ガラテア",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "704000",
+    "name": "モルガン",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "704100",
+    "name": "清少納言",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "704200",
+    "name": "クリームヒルト",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "704300",
+    "name": "伊吹童子",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "704400",
+    "name": "千利休",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "704600",
+    "name": "ドゥリーヨダナ",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "704700",
+    "name": "アルトリア・キャスター",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "704800",
+    "name": "永倉新八",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "704900",
+    "name": "静希草十郎",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "705000",
+    "name": "ロウヒ",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "705100",
+    "name": "リリス",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "705200",
+    "name": "呼延灼",
+    "className": "バーサーカー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "705300",
+    "name": "紅閻魔",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "705400",
+    "name": "ダイダロス",
+    "className": "バーサーカー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "800100",
+    "name": "マシュ・キリエライト",
+    "className": "シールダー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "900100",
+    "name": "ジャンヌ・ダルク",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "900200",
+    "name": "天草四郎",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "900400",
+    "name": "マルタ",
+    "className": "ルーラー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "900500",
+    "name": "シャーロック・ホームズ",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "900600",
+    "name": "始皇帝",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "900700",
+    "name": "ケツァル・コアトル〔サンバ／サンタ〕",
+    "className": "ルーラー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "900800",
+    "name": "アストライア",
+    "className": "ルーラー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "900900",
+    "name": "アルトリア・ペンドラゴン",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "901000",
+    "name": "卑弥呼",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "901100",
+    "name": "アムール〔カレン〕",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "901200",
+    "name": "レオナルド・ダ・ヴィンチ",
+    "className": "ルーラー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "901300",
+    "name": "ジェームズ・モリアーティ",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "901400",
+    "name": "スカサハ＝スカディ",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "901500",
+    "name": "壱与",
+    "className": "ルーラー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "901600",
+    "name": "女教皇ヨハンナ",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "901700",
+    "name": "メリュジーヌ",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "901800",
+    "name": "上杉謙信",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "901900",
+    "name": "メタトロン・ジャンヌ",
+    "className": "ルーラー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1000100",
+    "name": "パッションリップ",
+    "className": "アルターエゴ",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1000200",
+    "name": "メルトリリス",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1000300",
+    "name": "殺生院キアラ",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1000400",
+    "name": "メカエリチャン",
+    "className": "アルターエゴ",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1000500",
+    "name": "メカエリチャンⅡ号機",
+    "className": "アルターエゴ",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1000700",
+    "name": "沖田総司〔オルタ〕",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1000800",
+    "name": "シトナイ",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1000900",
+    "name": "キングプロテア",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1001000",
+    "name": "蘆屋道満",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1001100",
+    "name": "マナナン・マク・リール〔バゼット〕",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1001200",
+    "name": "太歳星君",
+    "className": "アルターエゴ",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1001300",
+    "name": "スーパーバニヤン",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1001400",
+    "name": "徐福",
+    "className": "アルターエゴ",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "1001500",
+    "name": "グレゴリー・ラスプーチン",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1001600",
+    "name": "ラーヴァ／ティアマト",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1001700",
+    "name": "ひびき＆千鍵",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1001800",
+    "name": "カズラドロップ",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1001900",
+    "name": "ジュネス・クレーン",
+    "className": "アルターエゴ",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1002000",
+    "name": "フローラ",
+    "className": "アルターエゴ",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1002200",
+    "name": "アスカラポス",
+    "className": "アルターエゴ",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1100100",
+    "name": "アンリマユ",
+    "className": "アヴェンジャー",
+    "rarity": 0,
+    "maxLevel": 90
+  },
+  {
+    "id": "1100200",
+    "name": "巌窟王",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1100300",
+    "name": "ジャンヌ・ダルク〔オルタ〕",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1100400",
+    "name": "ゴルゴーン",
+    "className": "アヴェンジャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1100500",
+    "name": "ヘシアン・ロボ",
+    "className": "アヴェンジャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1100600",
+    "name": "アントニオ・サリエリ",
+    "className": "アヴェンジャー",
+    "rarity": 3,
+    "maxLevel": 70
+  },
+  {
+    "id": "1100700",
+    "name": "織田信長",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1100900",
+    "name": "スペース・イシュタル",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1101000",
+    "name": "平景清",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1101100",
+    "name": "カーマ",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1101200",
+    "name": "謎の蘭丸X",
+    "className": "アヴェンジャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1101300",
+    "name": "マリー・アントワネット〔オルタ〕",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1101400",
+    "name": "宇津見エリセ",
+    "className": "アヴェンジャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1101500",
+    "name": "ニトクリス〔オルタ〕",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1101600",
+    "name": "クロエ・フォン・アインツベルン",
+    "className": "アヴェンジャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1101700",
+    "name": "巌窟王　モンテ・クリスト",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1101800",
+    "name": "源頼光／丑御前",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1101900",
+    "name": "徐福",
+    "className": "アヴェンジャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1102000",
+    "name": "ジョン・ラックランド",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "1102100",
+    "name": "藤堂平助",
+    "className": "アヴェンジャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1102200",
+    "name": "終わりのエリザベート",
+    "className": "アヴェンジャー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "1102300",
+    "name": "キングプロテア・オルタ",
+    "className": "アヴェンジャー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2300100",
+    "name": "ＢＢ",
+    "className": "ムーンキャンサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2300200",
+    "name": "ＢＢ",
+    "className": "ムーンキャンサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2300300",
+    "name": "大いなる石像神",
+    "className": "ムーンキャンサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2300400",
+    "name": "殺生院キアラ",
+    "className": "ムーンキャンサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2300500",
+    "name": "アーキタイプ：アース",
+    "className": "ムーンキャンサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2300600",
+    "name": "ＢＢドバイ",
+    "className": "ムーンキャンサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2300700",
+    "name": "岸波白野",
+    "className": "ムーンキャンサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2300800",
+    "name": "岸波白野",
+    "className": "ムーンキャンサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2300900",
+    "name": "謎の代行者C.I.E.L",
+    "className": "ムーンキャンサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2301000",
+    "name": "テノチティトラン",
+    "className": "ムーンキャンサー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2301100",
+    "name": "玉兎",
+    "className": "ムーンキャンサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2301200",
+    "name": "キングプロテア",
+    "className": "ムーンキャンサー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2500100",
+    "name": "アビゲイル・ウィリアムズ",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2500200",
+    "name": "葛飾北斎",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2500300",
+    "name": "謎のヒロインXX",
+    "className": "フォーリナー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2500400",
+    "name": "楊貴妃",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2500500",
+    "name": "ボイジャー",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2500600",
+    "name": "ヴァン・ゴッホ",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2500700",
+    "name": "アビゲイル・ウィリアムズ〔夏〕",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2500800",
+    "name": "謎のアイドルX〔オルタ〕",
+    "className": "フォーリナー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2500900",
+    "name": "闇のコヤンスカヤ",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2501000",
+    "name": "ジャック・ド・モレー",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2501100",
+    "name": "ククルカン",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2501200",
+    "name": "ノクナレア・ヤラアーンドゥ",
+    "className": "フォーリナー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2501300",
+    "name": "ワンジナ",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2501400",
+    "name": "蒼崎青子",
+    "className": "フォーリナー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2501600",
+    "name": "謎のヒロインXX〔オルタ〕",
+    "className": "フォーリナー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2800100",
+    "name": "オベロン",
+    "className": "プリテンダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2800200",
+    "name": "ヘファイスティオン",
+    "className": "プリテンダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2800300",
+    "name": "レディ・アヴァロン",
+    "className": "プリテンダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2800400",
+    "name": "九紋竜エリザ",
+    "className": "プリテンダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2800500",
+    "name": "トラロック",
+    "className": "プリテンダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2800600",
+    "name": "ケット・クー・ミコケル",
+    "className": "プリテンダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2800700",
+    "name": "アレッサンドロ・ディ・カリオストロ",
+    "className": "プリテンダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2800800",
+    "name": "アビゲイル・ウィリアムズ〔サンタ〕",
+    "className": "プリテンダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "2800900",
+    "name": "ファンタズムーン",
+    "className": "プリテンダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2801000",
+    "name": "ダンテ・アリギエーリ",
+    "className": "プリテンダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2801100",
+    "name": "テュフォン・エフェメロス",
+    "className": "プリテンダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2801200",
+    "name": "ソロモン",
+    "className": "プリテンダー",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "2801300",
+    "name": "ハベトロット",
+    "className": "プリテンダー",
+    "rarity": 4,
+    "maxLevel": 80
+  },
+  {
+    "id": "3300100",
+    "name": "ソドムズビースト／ドラコー",
+    "className": "ビースト",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "3300200",
+    "name": "エレシュキガル",
+    "className": "ビースト",
+    "rarity": 5,
+    "maxLevel": 90
+  },
+  {
+    "id": "4000100",
+    "name": "Ｕ－オルガマリー",
+    "className": "ビースト",
+    "rarity": 5,
+    "maxLevel": 90
+  }
+]

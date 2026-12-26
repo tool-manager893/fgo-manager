@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FGOサーヴァント一覧生成</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 16px;
+      line-height: 1.7;
+    }
+
+    button {
+      padding: 12px 20px;
+      cursor: pointer;
+      margin: 8px 0;
+    }
+
+    #status {
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <h1>FGOサーヴァント一覧生成</h1>
+
+  <p>
+    Atlas Academyの日本版データから
+    プレイアブル候補を抽出します。
+  </p>
+
+  <button id="loadButton">一覧を取得してJSONを生成</button>
+
+  <p id="status">まだ取得していません。</p>
+  <ul id="summary"></ul>
+
+  <script>
+    const button = document.getElementById("loadButton");
+    const status = document.getElementById("status");
+    const summary = document.getElementById("summary");
+
+    const classNames = {
+      saber: "セイバー",
+      archer: "アーチャー",
+      lancer: "ランサー",
+      rider: "ライダー",
+      caster: "キャスター",
+      assassin: "アサシン",
+      berserker: "バーサーカー",
+      shielder: "シールダー",
+      ruler: "ルーラー",
+      alterEgo: "アルターエゴ",
+      avenger: "アヴェンジャー",
+      moonCancer: "ムーンキャンサー",
+      foreigner: "フォーリナー",
+      pretender: "プリテンダー",
+      beast: "ビースト",
+      beastEresh: "ビースト",
+      unBeastOlgaMarie: "ビースト",
+      loreGrandCaster: "グランドキャスター",
+      grandCaster: "グランドキャスター"
+    };
+
+    const maxLevels = {
+      1: 60,
+      2: 65,
+      3: 70,
+      4: 80,
+      5: 90
+    };
+
+    button.addEventListener("click", async () => {
+      button.disabled = true;
+      summary.replaceChildren();
+      status.textContent = "データを取得しています…";
+
+      try {
+        const response = await fetch(
+          "https://api.atlasacademy.io/export/JP/basic_servant.json"
+        );
+
+        if (!response.ok) {
+          throw new Error("Atlas Academyからデータを取得できませんでした");
+        }
+
+        const source = await response.json();
+
+        // プレイアブル候補だけを抽出
+        const candidates = source.filter((servant) => {
+          const validType =
+            servant.type === "normal" ||
+            servant.type === "heroine";
+
+          const hasCollectionNo =
+            Number(servant.collectionNo) > 0;
+
+          const flags = Array.isArray(servant.flags)
+            ? servant.flags
+            : [];
+
+          const npcOnly = flags.includes("onlyUseForNpc");
+
+          return validType && hasCollectionNo && !npcOnly;
+        });
+
+        // IDで重複を除去
+        const unique = new Map();
+
+        candidates.forEach((servant) => {
+          unique.set(String(servant.id), servant);
+        });
+
+        // 管理ツール用の形式に変換
+        const servants = Array.from(unique.values())
+          .map((servant) => ({
+            id: String(servant.id),
+            name: servant.name,
+            className:
+              classNames[servant.className] ??
+              servant.className,
+            rarity: servant.rarity,
+            maxLevel:
+              servant.lvMax ??
+              maxLevels[servant.rarity] ??
+              90
+          }))
+          .sort((a, b) =>
+            Number(a.id) - Number(b.id)
+          );
+
+        // クラス別件数を集計
+        const counts = {};
+
+        servants.forEach((servant) => {
+          counts[servant.className] =
+            (counts[servant.className] ?? 0) + 1;
+        });
+
+        status.textContent =
+          `取得元データ：${source.length}件\n` +
+          `抽出候補：${servants.length}騎\n` +
+          "JSONファイルを生成しました。";
+
+        Object.entries(counts).forEach(([name, count]) => {
+          const item = document.createElement("li");
+          item.textContent = `${name}：${count}騎`;
+          summary.appendChild(item);
+        });
+
+        // JSONファイルをダウンロード
+        const blob = new Blob(
+          [JSON.stringify(servants, null, 2)],
+          { type: "application/json" }
+        );
+
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+
+        link.href = url;
+        link.download = "servants.json";
+        link.click();
+
+        URL.revokeObjectURL(url);
+
+      } catch (error) {
+        status.textContent =
+          "取得に失敗しました。\n" + error.message;
+      } finally {
+        button.disabled = false;
+      }
+    });
+  </script>
+</body>
+</html>

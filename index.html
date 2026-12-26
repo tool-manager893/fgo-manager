@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FGO Servant Manager</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <div>
+      <h1>FGO Servant Manager</h1>
+      <p>サーヴァント育成管理ツール</p>
+    </div>
+    <span class="version">試作版 0.1</span>
+  </header>
+
+  <main class="container">
+    <nav class="main-nav" aria-label="メインメニュー">
+      <button id="roster-page-button" class="main-nav-button is-active" type="button">サーヴァント管理</button>
+      <button id="inventory-page-button" class="main-nav-button" type="button">所持アイテム</button>
+      <button id="party-page-button" class="main-nav-button" type="button">パーティー管理</button>
+    </nav>
+    <div id="roster-page">
+    <section class="summary">
+      <div class="summary-card">
+        <span>登録数</span>
+        <strong id="total-count">0</strong>
+      </div>
+      <div class="summary-card">
+        <span>所持数</span>
+        <strong id="owned-count">0</strong>
+      </div>
+      <div class="summary-card">
+        <span>未所持数</span>
+        <strong id="unowned-count">0</strong>
+      </div>
+    </section>
+
+    <section class="toolbar">
+      <input
+        id="search"
+        type="search"
+        placeholder="名前で検索..."
+        aria-label="サーヴァント名で検索"
+      >
+
+      <select id="class-filter" aria-label="クラスで絞り込む">
+        <option value="all">すべてのクラス</option>
+      </select>
+
+      <select id="rarity-filter" aria-label="レア度で絞り込む">
+        <option value="all">すべてのレア度</option>
+        <option value="5">★★★★★</option><option value="4">★★★★</option>
+        <option value="3">★★★</option><option value="2">★★</option>
+        <option value="1">★</option><option value="0">★0</option>
+      </select>
+
+      <select id="ownership-filter" aria-label="所持状況で絞り込む">
+        <option value="all">所持状況：すべて</option>
+        <option value="owned">所持のみ</option>
+        <option value="unowned">未所持のみ</option>
+      </select>
+    </section>
+
+    <div class="list-heading">
+      <div class="list-heading-title">
+        <h2>サーヴァント一覧</h2>
+        <button id="refresh-servants-button" class="primary-action refresh-servants-button" type="button">サーヴァント情報を更新</button>
+      </div>
+      <div class="list-heading-actions">
+        <span id="result-count">0件</span>
+        <div class="view-switch" role="group" aria-label="表示形式">
+          <button id="card-view-button" class="view-button is-active" type="button" aria-pressed="true">カード</button>
+          <button id="list-view-button" class="view-button" type="button" aria-pressed="false">リスト</button>
+        </div>
+      </div>
+    </div>
+
+    <section id="servant-list" class="servant-grid"></section>
+
+    <p id="empty-message" class="empty-message" hidden>
+      該当するサーヴァントがいません。
+    </p>
+
+    <p id="save-status" class="save-status" role="status">
+      データはこのブラウザに保存されます。
+    </p>
+    </div>
+
+    <section id="materials-page" class="materials-page" hidden>
+      <div class="materials-subnav" role="group" aria-label="素材ページ表示">
+        <button id="required-materials-tab" class="materials-tab is-active" type="button" aria-pressed="true">必要素材</button>
+        <button id="inventory-materials-tab" class="materials-tab" type="button" aria-pressed="false">所持アイテム</button>
+      </div>
+      <div id="required-materials-view">
+      <div class="materials-heading">
+        <div>
+          <h2>必要素材計算</h2>
+          <p>所持サーヴァントを現在の育成状態から目標まで強化する場合の必要数を計算します。</p>
+        </div>
+        <button id="calculate-materials-button" class="primary-action" type="button">素材を再計算</button>
+      </div>
+      <div class="materials-options">
+        <div class="materials-filters">
+          <select id="materials-class-filter" aria-label="素材計算のクラスで絞り込む"><option value="all">クラス：すべて</option></select>
+          <select id="materials-rarity-filter" aria-label="素材計算のレア度で絞り込む">
+            <option value="all">レア度：すべて</option>
+            <option value="5">★★★★★</option><option value="4">★★★★</option>
+            <option value="3">★★★</option><option value="2">★★</option>
+            <option value="1">★</option><option value="0">★0</option>
+          </select>
+          <select id="materials-readiness-filter" aria-label="育成可能条件で絞り込む">
+            <option value="all">育成可能：すべて</option>
+            <option value="normal">通常スキルLv.10可能</option>
+            <option value="append">アペンドLv.10可能</option>
+            <option value="both">通常＋アペンド両方Lv.10可能</option>
+          </select>
+        </div>
+        <label class="materials-option"><input id="include-appends" type="checkbox" checked> 未解放を含むアペンド5種すべてをLv.10まで計算</label>
+        <span id="materials-status" role="status">「素材を再計算」を押すと育成可能状況と必要素材を計算します。</span>
+      </div>
+      <div class="materials-summary materials-summary-two">
+        <div class="materials-summary-card"><span>計算対象</span><strong id="materials-servant-count">—</strong></div>
+        <div class="materials-summary-card"><span>必要QP</span><strong id="materials-qp-total">—</strong></div>
+      </div>
+      <section id="materials-readiness-list" class="materials-readiness-list"></section>
+      <div class="materials-table-heading">
+        <h3>素材一覧</h3>
+        <p>所持アイテム画面で登録した現在の所持数をもとに、不足数を表示します。</p>
+      </div>
+      <div class="materials-table-wrap">
+        <table class="materials-table">
+          <thead><tr><th>素材</th><th>必要数</th><th>現在の所持数</th><th>不足数</th></tr></thead>
+          <tbody id="materials-table-body"><tr><td colspan="4" class="materials-empty">まだ計算されていません。</td></tr></tbody>
+        </table>
+      </div>
+      <p class="materials-note">※育成可能判定は、現在の所持素材とQPでスキルをLv.10にできるかを判定します。通常スキル・アペンドの判定はそれぞれ独立しており、「両方」は両方の必要量を合算して判定します。素材データはAtlas Academyの日本版ゲームデータを参照します。</p>
+      </div>
+      <section id="inventory-materials-view" class="inventory-materials-view" hidden>
+        <div class="materials-heading">
+          <div><h2>所持アイテム</h2><p>ゲーム内の所持アイテム一覧のように、現在持っている育成素材の数を登録できます。</p></div>
+          <button id="refresh-inventory-button" class="primary-action" type="button">アイテム一覧を更新</button>
+        </div>
+        <div class="inventory-toolbar">
+          <input id="inventory-search" type="search" placeholder="素材名で検索..." aria-label="素材名で検索">
+          <span id="inventory-status" role="status">アイテム一覧を読み込みます。</span>
+        </div>
+        <div id="inventory-groups" class="inventory-groups"></div>
+      </section>
+    </section>
+
+    <section id="party-page" class="party-page" hidden>
+      <div class="materials-heading">
+        <div><h2>パーティー管理</h2><p>クエスト・編成・周回手順を登録できます。</p></div>
+        <button id="new-party-button" class="primary-action" type="button">＋ パーティーを作成</button>
+      </div>
+      <div class="party-layout">
+        <aside class="party-sidebar">
+          <h3>登録パーティー</h3>
+          <div id="party-list" class="party-list"></div>
+        </aside>
+        <section class="party-editor">
+          <p id="party-empty" class="materials-empty">まだパーティーが登録されていません。</p>
+          <div id="party-form" hidden>
+            <div class="party-form-grid">
+              <label>パーティー名<input id="party-name" type="text" placeholder="例：オーディール周回"></label>
+              <label>クエスト分類<select id="party-quest-type"><option value="event">イベント</option><option value="ordeal">オーディール・コール</option><option value="grand">冠位戴冠戦</option></select></label>
+              <label>クエスト名<select id="party-quest"></select></label>
+              <label>マスター礼装<select id="party-mystic-code"><option value="">データを読み込んでいます…</option></select></label>
+            </div>
+            <div id="mystic-code-preview" class="mystic-code-preview"></div>
+            <h3>サーヴァント編成（前衛3騎・後衛3騎）</h3>
+            <div class="party-formation-group"><h4>前衛</h4><div id="party-front-slots" class="party-servant-slots"></div></div>
+            <div class="party-formation-group"><h4>後衛</h4><div id="party-back-slots" class="party-servant-slots"></div></div>
+            <datalist id="party-servant-options"></datalist>
+            <datalist id="party-ce-options"></datalist>
+            <datalist id="party-bond-ce-options"></datalist>
+            <h3>詳細手順</h3>
+            <p class="party-help">Waveごとに行動するサーヴァントを選び、行動内容を自由入力できます。グランドも編成枠の役割から選択できます。</p>
+            <div id="party-steps" class="party-steps"></div>
+            <button id="add-party-step" class="secondary-action" type="button">＋ 手順を追加</button>
+            <div class="party-actions">
+              <button id="save-party-button" class="primary-action" type="button">保存</button>
+              <button id="duplicate-party-button" class="secondary-action" type="button">複製</button>
+              <button id="delete-party-button" class="danger-action" type="button">削除</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <div id="servant-modal" class="modal-backdrop" hidden>
+    <section class="servant-modal" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+      <button id="modal-close" class="modal-close" type="button" aria-label="閉じる">×</button>
+      <div class="modal-layout">
+        <div class="modal-art-wrap">
+          <img id="modal-art" class="modal-art" alt="" hidden>
+          <div id="modal-art-placeholder" class="art-placeholder">画像を読み込み中…</div>
+        </div>
+        <div class="modal-content">
+          <p id="modal-class" class="modal-class"></p>
+          <h2 id="modal-name"></h2>
+          <p id="modal-rarity" class="modal-rarity"></p>
+          <div id="modal-progress" class="modal-progress"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
